@@ -95,3 +95,11 @@ Se for usar com dados reais da sua empresa, **não publique** a planilha nem o H
 ## Licença
 
 Sugestão: MIT.
+
+![Visão executiva](1.jpeg)
+![Visão executiva](2.jpeg)
+![Visão executiva](3.jpeg)
+![Visão executiva](4.jpeg)
+![Visão executiva](5.jpeg)
+![Visão executiva](6.jpeg)
+![Visão executiva](7.jpeg)
