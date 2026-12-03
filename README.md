@@ -92,9 +92,7 @@ A empresa de exemplo fabrica mochilas e acessórios. A base tem 25 SKUs (insumos
 
 Se for usar com dados reais da sua empresa, **não publique** a planilha nem o HTML gerado, pois o HTML carrega os dados embutidos. Mantenha esses arquivos fora do repositório (por exemplo, com um `.gitignore`).
 
-## Licença
 
-Sugestão: MIT.
 
 ![Visão executiva](1.jpeg)
 ![Visão executiva](2.jpeg)
