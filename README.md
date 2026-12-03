@@ -1,5 +1,26 @@
 # Supply Chain Analytics
 
+**Como transformei planilhas soltas em um painel que diz o que fazer amanhã de manhã**:
+
+Em muitas operações, estoque, compras, PCP e comercial olham para planilhas diferentes e chegam a conclusões diferentes. Em vez de esperar uma solução pronta, resolvi tomar a iniciativa e construir uma. O resultado foi um dashboard de Supply Chain que integra estoque, compras, PCP, produção e comercial a partir de uma única base de cadastros.
+Ele roda offline, em um único arquivo HTML, gerado por um script em Python sem dependências externas. Não precisa de servidor nem de licença.
+
+O que ele mostra
+Estoque: cobertura em dias, ruptura, excesso e itens parados, com conciliação entre o saldo diário e as movimentações.
+Compras: OCs abertas e atrasadas, e um scorecard de fornecedores com pontualidade, prazo médio e entregas parciais.
+PCP e Produção: quais OPs podem rodar com o estoque atual, com a explosão da ficha técnica e um simulador de quantidade e data.
+Comercial: pedidos com entrega próxima e todos os itens disponíveis para separação, e pedidos em risco.
+Diretoria: o capital imobilizado em estoque, a partir do custo unitário.
+Que decisões ele sustenta
+✅ Antecipar compras de itens com ruptura projetada
+✅ Cancelar ou adiar OCs de itens em excesso
+✅ Reavaliar fornecedores com baixa pontualidade
+✅ Priorizar as OPs que realmente têm insumo disponível
+✅ Separar primeiro os pedidos que já podem sair
+✅ Liberar capital parado em estoque sem giro
+Dados confiáveis vêm junto
+Como o tema das reuniões era acuracidade, o painel também aponta onde os dados estão incompletos, como itens fora do cadastro ou unidades divergentes. Uma aba de "Operador" lista essas correções, em vez de esconder o problema. Cada setor também vê o que mudou desde a última atualização e uma lista de tarefas classificadas como urgente, prioridade ou caso possível.
+
 Dashboard **offline** de Supply Chain que integra **Estoque, PCP, Compras, Produção e Comercial** a partir de uma única planilha de cadastros. O resultado é um arquivo HTML autocontido, gerado por um script Python que usa apenas a biblioteca padrão.
 
 > **Aviso:** todos os dados deste repositório são **fictícios**, criados para demonstração. Nomes de empresas, fornecedores, clientes, produtos, quantidades e custos são inventados. Qualquer semelhança com dados reais é coincidência.
